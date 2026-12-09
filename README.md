@@ -9,7 +9,8 @@ You need to disable EAC to use this mod!
 ## Description
 
 The pouch can be used to store all seeds you gather on your scavenging hunts.
-The briefcase can be used to store all the Magazines you come across.
+The briefcase can be used to store magazines and books. In the vanilla
+configuration it also collects items whose names end in `Schematic`.
 Usage is a bit convoluted, as I really just put this together in
 two evenings. Select the pouch in your inventory and activate one of the
 two item actions that will be presented (bag or unpack items). Only items
@@ -51,6 +52,7 @@ Only clone or download the repo if you know what you do!
 - Update V3.4 item and recipe configs and warn about unsupported overhaul mods
 - Refresh pouch, briefcase, and recipe translations for 7 Days to Die V3.4
 - Fix the briefcase unlock and isolate recipe effects from other Pack Mule mods
+- Include books and schematics in the vanilla magazine briefcase by default
 
 ### Version 0.2.0
 

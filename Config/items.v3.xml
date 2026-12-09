@@ -54,6 +54,7 @@
 	<append
 		xpath="/items/item[
     substring(@name, string-length(@name) - 7) = 'Magazine' or
+    substring(@name, string-length(@name) - 8) = 'Schematic' or
     starts-with(@name, 'bookFiremansAlmanac') or
     starts-with(@name, 'bookNightStalker') or
     starts-with(@name, 'bookLuckyLooter') or
