@@ -32,7 +32,7 @@ See how the seeds pouch and the magazine briefcase are set up.
 ## How to unlock
 
 I've put the seed pouch behind pack mule perk level 2 (bag lady),
-and the briefcase behind pack mule perk level 2 (neat and tidy),
+and the briefcase behind pack mule perk level 3 (neat and tidy),
 mainly in order to make that perk branch a little more useful ;)
 
 ### Download and Install
@@ -50,6 +50,7 @@ Only clone or download the repo if you know what you do!
 - Restore packing and unpacking actions after the 7 Days to Die V3.4 update
 - Update V3.4 item and recipe configs and warn about unsupported overhaul mods
 - Refresh pouch, briefcase, and recipe translations for 7 Days to Die V3.4
+- Fix the briefcase unlock and isolate recipe effects from other Pack Mule mods
 
 ### Version 0.2.0
 
