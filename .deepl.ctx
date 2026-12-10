@@ -1,0 +1,7 @@
+This 7 Days to Die mod adds a seed pouch and a briefcase for compacting eligible inventory items. Collect packs matching items from the backpack, not the toolbar; Unpack returns stored items to the inventory, dropping any overflow on the ground. The briefcase accepts magazines and books, and in the vanilla configuration matching schematics.
+
+The vanilla seed pouch recipe unlocks at Pack Mule level 2 and the briefcase at level 3; Afterlife uses different crafting unlocks, so its descriptions omit Pack Mule. Pack Mule is the in-game perk name, not an animal. Collect and Unpack are narrow inventory action labels; keep labels short and place details in descriptions. Preserve literal formatting and identifiers.
+
+For German, the official in-game perk name Pack Mule is Packesel. Pack means Einpacken into the selected pouch or briefcase, not collecting items from the world. Address the player informally and distinguish the pouch or briefcase from the backpack.
+
+Der Vorteil Packesel schaltet den Samenbeutel auf Stufe 2 und die Aktentasche auf Stufe 3 frei. Mit Einpacken verstaust du Gegenstände aus dem Rucksack im Beutel oder in der Aktentasche.

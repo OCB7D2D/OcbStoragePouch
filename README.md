@@ -49,6 +49,7 @@ Only clone or download the repo if you know what you do!
 
 - Restore packing and unpacking actions after the 7 Days to Die V3.4 update
 - Update V3.4 item and recipe configs and warn about unsupported overhaul mods
+- Refresh pouch, briefcase, and recipe translations for 7 Days to Die V3.4
 
 ### Version 0.2.0
 
