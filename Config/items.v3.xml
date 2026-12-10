@@ -2,7 +2,7 @@
 	<append xpath="/items">
 		<item name="OcbSeedPouch">
 			<!-- <property name="DisplayType" value="clothing"/> -->
-			<property name="Tags" value="canHaveCosmetic,noMods,clothing"/>
+			<property name="Tags" value="canHaveCosmetic,noMods,clothing,tool"/>
 			<property name="TintColor" value="255,255,255"/>
 			<property name="UnlockedBy" value="perkPackMule"/>
 			<property name="HoldType" value="45"/>
@@ -27,7 +27,7 @@
 		</item>
 		<item name="OcbBriefcase">
 			<!-- <property name="DisplayType" value="clothing"/> -->
-			<property name="Tags" value="canHaveCosmetic,noMods,clothing"/>
+			<property name="Tags" value="canHaveCosmetic,noMods,clothing,tool"/>
 			<property name="TintColor" value="255,255,255"/>
 			<property name="UnlockedBy" value="perkPackMule"/>
 			<property name="HoldType" value="45"/>
