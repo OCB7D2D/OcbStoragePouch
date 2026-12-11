@@ -28,23 +28,25 @@ public class ItemActionEntryLoadPouch : BaseItemActionEntry
 
     public override void OnActivated()
     {
-        var bag = ItemController.xui.PlayerInventory.Backpack;
-        var belt = ItemController.xui.PlayerInventory.Toolbelt;
         object inv = Pouch.GetMetadata("seeds");
         var pouch = new List<ItemStack>();
         if (inv != null) OcbStoragePouch.Decode(inv, pouch);
         HideCollectedItems = true;
-        for (int i = 0; i < pouch.Count; i++)
+        try
         {
-            if (!Controller.xui.PlayerInventory.AddItem(pouch[i], false))
-                Controller.xui.PlayerInventory.DropItem(pouch[i]);
+            for (int i = 0; i < pouch.Count; i++)
+            {
+                if (!Controller.xui.PlayerInventory.AddItem(pouch[i], false))
+                    Controller.xui.PlayerInventory.DropItem(pouch[i]);
+            }
         }
-        HideCollectedItems = false;
-        Pouch.SetMetadata("seeds", "", TypeTag.String);
-        bag.SetSlots(bag.GetSlots());
-        belt.SetSlots(belt.GetSlots());
-        Stack.itemValue = Pouch;
-        Controller.ItemStack = Stack;
+        finally
+        {
+            HideCollectedItems = false;
+        }
+        var updatedStack = Stack.Clone();
+        updatedStack.itemValue.SetMetadata("seeds", "", TypeTag.String);
+        Controller.ItemStack = updatedStack;
     }
 
     // ####################################################################

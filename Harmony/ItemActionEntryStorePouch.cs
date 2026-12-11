@@ -38,15 +38,14 @@ public class ItemActionEntryStorePouch : BaseItemActionEntry
 
     public override void OnActivated()
     {
-        var bag = ItemController.xui.PlayerInventory.Backpack;
-        var belt = ItemController.xui.PlayerInventory.Toolbelt;
+        var inventory = ItemController.xui.PlayerInventory;
         object inv = Pouch.GetMetadata("seeds");
         // Get the types we can collect in this pouch
         string[] types = Pouch.ItemClass.Properties
             .GetString("StoragePouch").Split(',');
         var pouch = new List<ItemStack>();
         if (inv != null) OcbStoragePouch.Decode(inv, pouch);
-        ItemStack[] slots = bag.GetSlots();
+        ItemStack[] slots = inventory.GetBackpackItemStacks();
         for (int i = 0; i < slots.Length; i++)
         {
             ItemStack slot = slots[i];
@@ -57,11 +56,10 @@ public class ItemActionEntryStorePouch : BaseItemActionEntry
             pouch.Add(slot); // Add to pouch
         }
         var data = OcbStoragePouch.Encode(pouch);
-        Pouch.SetMetadata("seeds", data, TypeTag.String);
-        bag.SetSlots(bag.GetSlots());
-        belt.SetSlots(belt.GetSlots());
-        Stack.itemValue = Pouch;
-        Controller.ItemStack = Stack;
+        var updatedStack = Stack.Clone();
+        updatedStack.itemValue.SetMetadata("seeds", data, TypeTag.String);
+        inventory.SetBackpackItemStacks(slots);
+        Controller.ItemStack = updatedStack;
     }
 
     // ####################################################################

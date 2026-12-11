@@ -45,6 +45,10 @@ Only clone or download the repo if you know what you do!
 
 ## Changelog
 
+### Unreleased
+
+- Restore packing and unpacking actions after the 7 Days to Die V3.4 update
+
 ### Version 0.2.0
 
 - Update for 7D2D V2.0 stable
