@@ -40,13 +40,10 @@ public class OcbStoragePouch : IModApi
     // ####################################################################
 
     // Patch to add pin option into action list
-    [HarmonyPatch(typeof(XUiC_ItemActionList))]
-    [HarmonyPatch("SetCraftingActionList")]
+    [HarmonyPatch(typeof(XUiC_ItemActionList), nameof(XUiC_ItemActionList.SetCraftingActionList))]
     public class XUiC_ItemActionList_SetCraftingActionList
     {
         static void Postfix(XUiC_ItemActionList __instance,
-            List<BaseItemActionEntry> ___itemActionEntries,
-            XUiC_RecipeCraftCount ___craftCountControl,
             XUiController itemController)
         {
             if (itemController is XUiC_ItemStack stackController)
@@ -60,7 +57,7 @@ public class OcbStoragePouch : IModApi
                 __instance.AddActionListEntry(new ItemActionEntryLoadPouch(
                     stackController, itemStack1, itemValue1));
                 // Remove scrap option to avoid unfortunate mishaps
-                ___itemActionEntries.RemoveAll(x => x is ItemActionEntryScrap);
+                __instance.itemActionEntries.RemoveAll(x => x is ItemActionEntryScrap);
             }
         }
     }

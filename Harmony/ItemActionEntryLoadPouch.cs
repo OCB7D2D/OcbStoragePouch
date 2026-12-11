@@ -56,7 +56,7 @@ public class ItemActionEntryLoadPouch : BaseItemActionEntry
 
     static bool HideCollectedItems = false;
 
-    [HarmonyPatch(typeof(XUiC_CollectedItemList), "AddItemStack")]
+    [HarmonyPatch(typeof(XUiC_CollectedItemList), nameof(XUiC_CollectedItemList.AddItemStack))]
     static class CollectedItemListAddItemStackPatch
     {
         static bool Prefix() => !HideCollectedItems;
