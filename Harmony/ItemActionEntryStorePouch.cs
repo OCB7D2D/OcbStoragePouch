@@ -49,7 +49,9 @@ public class ItemActionEntryStorePouch : BaseItemActionEntry
             if (ic == null) continue;
             if (!IsBagable(ic)) continue;
             slots[i] = ItemStack.Empty.Clone();
-            pouch.Add(slot); // Add to pouch
+            if (!XUiM_PlayerInventory.TryStackItem(
+                0, slot, pouch.ToArray()))
+                    pouch.Add(slot);
         }
         string data = OcbStoragePouch.Encode(pouch);
         var updatedStack = Stack.Clone();

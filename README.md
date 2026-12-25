@@ -19,9 +19,9 @@ When unpacking the pouch, any item that will not fit your inventory, will
 be spilled on the ground. I may improve these behaviors in the future if
 people think this is a useful mod!
 
-Packed items use the game's item serialization, preserving quality,
-modifications, and supported metadata while stored. The game may merge
-same-type stacks when unpacking, which can discard per-stack differences.
+Packed items use the game's item serialization, including quality,
+modifications, and supported metadata. Same-type stacks can merge when packing
+or unpacking, which can discard per-stack differences.
 
 ## Compatibility with other Mods
 
@@ -60,6 +60,7 @@ Only clone or download the repo if you know what you do!
 - Keep the pouch after dependencies when their order is immediately adjacent
 - Prevent pouch actions from appearing on empty or unavailable item stacks
 - Preserve packed item data; unpack before updating due to the format change
+- Merge compatible item stacks when packing a pouch
 
 ### Version 0.2.0
 
