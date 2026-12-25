@@ -1,4 +1,4 @@
-# OCB Storage Pouch  - 7 Days to Die (V2.1) Addon
+# OCB Storage Pouch  - 7 Days to Die (V3.4) Addon
 
 Mod to store all seeds in a pouch to free up used inventory slots.
 
@@ -50,7 +50,7 @@ Only clone or download the repo if you know what you do!
 
 ## Changelog
 
-### Unreleased
+### Version 0.3.0
 
 - Restore packing and unpacking actions after the 7 Days to Die V3.4 update
 - Update V3.4 item and recipe configs and warn about unsupported overhaul mods
