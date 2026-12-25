@@ -44,6 +44,7 @@ public class ItemActionEntryStorePouch : BaseItemActionEntry
         ItemStack[] slots = inventory.GetBackpackItemStacks();
         for (int i = 0; i < slots.Length; i++)
         {
+            if (inventory.Backpack.ItemGrid.IsSlotLocked(i)) continue;
             ItemStack slot = slots[i];
             var ic = slot?.itemValue?.ItemClass;
             if (ic == null) continue;

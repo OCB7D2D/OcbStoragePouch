@@ -14,10 +14,10 @@ configuration it also collects items whose names end in `Schematic`.
 Usage is a bit convoluted, as I really just put this together in
 two evenings. Select the pouch in your inventory and activate one of the
 two item actions that will be presented (bag or unpack items). Only items
-in your backpack will be bagged (items in your toolbar will stay there).
-When unpacking the pouch, any item that will not fit your inventory, will
-be spilled on the ground. I may improve these behaviors in the future if
-people think this is a useful mod!
+in unlocked backpack slots will be bagged; locked slots and items in your
+toolbar will stay untouched. When unpacking the pouch, any item that will
+not fit your inventory, will be spilled on the ground. I may improve these
+behaviors in the future if people think this is a useful mod!
 
 Packed items use the game's item serialization, including quality,
 modifications, and supported metadata. Same-type stacks can merge when packing
@@ -49,6 +49,10 @@ Otherwise please use one of the [official releases][2] here.
 Only clone or download the repo if you know what you do!
 
 ## Changelog
+
+### Unreleased
+
+- Keep items in locked backpack slots when packing pouches
 
 ### Version 0.3.0
 
