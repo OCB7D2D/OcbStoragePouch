@@ -19,6 +19,10 @@ When unpacking the pouch, any item that will not fit your inventory, will
 be spilled on the ground. I may improve these behaviors in the future if
 people think this is a useful mod!
 
+Packed items use the game's item serialization, preserving quality,
+modifications, and supported metadata while stored. The game may merge
+same-type stacks when unpacking, which can discard per-stack differences.
+
 ## Compatibility with other Mods
 
 Other mods that add seeds will either need to use the same name schema
@@ -54,6 +58,8 @@ Only clone or download the repo if you know what you do!
 - Fix the briefcase unlock and isolate recipe effects from other Pack Mule mods
 - Include books and schematics in the vanilla magazine briefcase by default
 - Keep the pouch after dependencies when their order is immediately adjacent
+- Prevent pouch actions from appearing on empty or unavailable item stacks
+- Preserve packed item data; unpack before updating due to the format change
 
 ### Version 0.2.0
 

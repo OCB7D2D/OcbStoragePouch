@@ -28,9 +28,8 @@ public class ItemActionEntryLoadPouch : BaseItemActionEntry
 
     public override void OnActivated()
     {
-        object inv = Pouch.GetMetadata("seeds");
         var pouch = new List<ItemStack>();
-        if (inv != null) OcbStoragePouch.Decode(inv, pouch);
+        OcbStoragePouch.ReadContents(Pouch, pouch);
         HideCollectedItems = true;
         try
         {
@@ -44,8 +43,11 @@ public class ItemActionEntryLoadPouch : BaseItemActionEntry
         {
             HideCollectedItems = false;
         }
+        pouch.Clear();
         var updatedStack = Stack.Clone();
-        updatedStack.itemValue.SetMetadata("seeds", "", TypeTag.String);
+        updatedStack.itemValue.SetMetadata(
+            OcbStoragePouch.PouchMetadataKey,
+            OcbStoragePouch.Encode(pouch), TypeTag.String);
         Controller.ItemStack = updatedStack;
     }
 
