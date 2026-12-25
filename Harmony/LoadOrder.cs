@@ -29,12 +29,12 @@ namespace LoadOrder
             // Didn't detect ourself?
             if (myPos == -1)
             {
-                Log.Error("Did not detect our own Mod?");
+                Log.Error("[OcbStoragePouch] Did not detect our own mod.");
                 return;
             }
             // Detected no dependencies?
             if (depPos == -1) return;
-            if (depPos < myPos) return;
+            if (depPos <= myPos) return;
             // Move our mod after deps
             var item = __result[myPos];
             __result.RemoveAt(myPos);

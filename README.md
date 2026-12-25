@@ -53,6 +53,7 @@ Only clone or download the repo if you know what you do!
 - Refresh pouch, briefcase, and recipe translations for 7 Days to Die V3.4
 - Fix the briefcase unlock and isolate recipe effects from other Pack Mule mods
 - Include books and schematics in the vanilla magazine briefcase by default
+- Keep the pouch after dependencies when their order is immediately adjacent
 
 ### Version 0.2.0
 
